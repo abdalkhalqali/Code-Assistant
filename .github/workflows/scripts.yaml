@@ -44,7 +44,7 @@ jobs:
         uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
 
       - name: Install test utilities
-        run: apk add bats checkbashisms
+        run: apk add bats checkbashisms jq
 
       - name: Check Bashisms
         run: checkbashisms ./install.sh
